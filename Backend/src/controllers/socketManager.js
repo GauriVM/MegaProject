@@ -1,6 +1,7 @@
-import socketIO from "socket.io";
+import { createRequire } from "node:module";
 
-const { Server } = socketIO;
+const require = createRequire(import.meta.url);
+const { Server } = require("socket.io");
 
 
 let connections = {}
