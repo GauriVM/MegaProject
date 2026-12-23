@@ -1,4 +1,6 @@
-import { Server } from "socket.io"
+import socketIO from "socket.io";
+
+const { Server } = socketIO;
 
 
 let connections = {}
